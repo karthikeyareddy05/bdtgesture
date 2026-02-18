@@ -1,0 +1,647 @@
+2026-02-18 14:30:41,811 | INFO     | __main__ | === AI Gesture Control starting ===
+2026-02-18 14:30:41,811 | INFO     | mouse_controller | Screen size detected: 1680 x 1050
+2026-02-18 14:30:41,811 | INFO     | system_controller | Using macOS system controller
+2026-02-18 14:30:44,769 | INFO     | __main__ | Camera opened: 640x480 @ 30 FPS target
+2026-02-18 14:30:57,589 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:30:58,590 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:30:59,592 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:00,592 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:01,593 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:02,594 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:03,595 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:04,597 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:05,598 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:06,599 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:07,601 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:08,602 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:09,603 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:10,605 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:11,606 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:12,607 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:13,608 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:14,609 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:15,611 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:16,611 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:17,613 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:18,614 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:19,616 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:20,617 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:21,618 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:22,619 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:23,621 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:24,623 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:25,624 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:26,626 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:27,628 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:28,629 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:29,631 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:30,632 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:31,634 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:32,635 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:33,636 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:34,638 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:35,639 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:36,641 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:37,643 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:38,644 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:39,646 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:40,647 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:41,649 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:42,650 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:43,651 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:44,652 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:45,653 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:46,655 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:47,656 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:48,656 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:49,658 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:50,660 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:51,661 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:52,663 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:53,664 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:54,665 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:55,666 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:56,667 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:57,668 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:58,465 | INFO     | __main__ | === AI Gesture Control starting ===
+2026-02-18 14:31:58,466 | INFO     | mouse_controller | Screen size detected: 1680 x 1050
+2026-02-18 14:31:58,466 | INFO     | system_controller | Using macOS system controller
+2026-02-18 14:31:58,669 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:31:59,670 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:00,098 | INFO     | __main__ | Camera opened: 640x480 @ 30 FPS target
+2026-02-18 14:32:00,678 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:01,680 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:01,970 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:02,682 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:02,985 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:03,615 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:03,682 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:04,186 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:04,683 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:05,684 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:05,783 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:06,686 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:06,784 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:07,687 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:07,816 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:08,688 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:09,490 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:32:09,690 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:10,692 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:10,840 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:32:11,693 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:12,050 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:12,695 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:13,289 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:13,696 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:14,333 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:32:14,697 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:14,814 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:15,698 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:16,052 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:16,214 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:16,699 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:17,290 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:32:17,700 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:18,578 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:18,702 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:19,702 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:20,703 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:21,704 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:22,706 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:23,709 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:24,710 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:25,711 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:26,712 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:27,713 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:28,714 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:29,715 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:30,716 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:31,717 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:32,718 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:33,719 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:34,720 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:35,721 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:36,722 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:37,724 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:38,725 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:39,726 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:39,881 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:40,727 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:40,893 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:32:41,728 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:41,924 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:42,729 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:42,925 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:43,731 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:43,952 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:44,732 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:45,733 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:46,048 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:46,734 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:47,735 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:48,736 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:49,737 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:50,739 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:51,740 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:52,741 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:53,433 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:53,742 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:54,181 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:32:54,498 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:54,743 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:55,745 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:56,746 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:56,845 | INFO     | system_controller | App switch triggered
+2026-02-18 14:32:57,664 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:32:57,747 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:58,748 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:32:59,749 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:00,750 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:01,752 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:02,753 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:03,754 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:04,755 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:05,048 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:05,756 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:06,757 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:07,759 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:08,042 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:08,760 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:09,761 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:09,888 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:10,762 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:11,763 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:12,243 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:12,764 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:13,766 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:13,989 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:14,555 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:14,767 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:15,020 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:15,768 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:16,020 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:16,470 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:16,769 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:17,022 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:17,770 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:18,771 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:19,773 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:20,774 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:21,256 | INFO     | system_controller | Screenshot saved: screenshot_20260218_143317.png
+2026-02-18 14:33:21,257 | INFO     | __main__ | Screenshot saved → screenshot_20260218_143317.png
+2026-02-18 14:33:21,653 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:21,775 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:22,776 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:23,777 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:24,779 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:25,780 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:26,781 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:26,787 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:33:27,483 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:27,782 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:28,783 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:29,784 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:30,785 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:30,976 | INFO     | system_controller | Screenshot saved: screenshot_20260218_143327.png
+2026-02-18 14:33:30,977 | INFO     | __main__ | Screenshot saved → screenshot_20260218_143327.png
+2026-02-18 14:33:31,376 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:31,516 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:31,786 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:32,424 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:33:32,616 | INFO     | system_controller | App switch triggered
+2026-02-18 14:33:32,787 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:33,524 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:33,788 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:34,535 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:33:34,789 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:35,722 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:35,790 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:35,936 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:36,128 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:36,334 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:36,535 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:36,740 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:36,791 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:36,952 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:37,162 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:37,369 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:37,568 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:37,766 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:37,792 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:37,958 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:38,592 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:38,793 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:39,794 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:40,796 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:41,067 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:41,797 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:41,884 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:42,088 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:42,298 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:42,494 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:42,695 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:42,798 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:42,894 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:43,098 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:43,294 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:43,799 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:44,720 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:44,800 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:44,924 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:45,122 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:45,325 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:45,528 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:45,732 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:45,802 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:45,925 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:46,123 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:46,546 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:46,803 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:47,574 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:33:47,804 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:48,704 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:48,805 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:49,806 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:50,807 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:51,186 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:51,390 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:51,598 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:51,796 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:51,808 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:51,991 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:52,189 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:52,809 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:52,837 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:53,811 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:54,812 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:55,813 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:56,110 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:56,300 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:56,778 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:56,814 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:57,004 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:57,347 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:57,557 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:57,815 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:58,104 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:58,317 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:33:58,704 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:33:58,816 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:33:59,817 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:00,818 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:01,819 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:02,033 | INFO     | system_controller | Screenshot saved: screenshot_20260218_143358.png
+2026-02-18 14:34:02,034 | INFO     | __main__ | Screenshot saved → screenshot_20260218_143358.png
+2026-02-18 14:34:02,820 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:03,438 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:03,821 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:04,457 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:04,823 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:05,485 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:05,824 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:06,536 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:06,825 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:07,537 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:07,826 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:08,561 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:08,827 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:09,828 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:10,829 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:11,831 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:12,832 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:13,833 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:14,834 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:15,632 | INFO     | system_controller | Screenshot saved: screenshot_20260218_143412.png
+2026-02-18 14:34:15,632 | INFO     | __main__ | Screenshot saved → screenshot_20260218_143412.png
+2026-02-18 14:34:15,835 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:16,836 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:17,506 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:17,837 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:18,838 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:19,165 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:19,840 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:20,841 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:21,841 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:22,842 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:23,094 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:23,844 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:24,281 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:34:24,845 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:25,846 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:26,848 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:27,848 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:28,850 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:29,851 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:30,292 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:30,852 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:30,890 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:31,418 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:31,853 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:32,392 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:32,854 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:33,413 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:33,855 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:34,856 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:35,803 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:35,858 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:36,823 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:36,859 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:37,847 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:37,860 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:37,987 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:38,861 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:39,183 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:39,521 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:39,862 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:40,362 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:40,864 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:41,388 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:41,518 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:41,864 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:42,510 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:42,819 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:42,865 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:43,866 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:43,974 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:44,618 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:44,867 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:45,445 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:45,867 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:46,869 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:47,870 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:48,871 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:49,871 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:50,872 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:51,874 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:52,875 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:53,876 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:54,081 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:54,877 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:55,113 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:55,556 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:34:55,878 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:56,446 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:56,879 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:57,478 | INFO     | system_controller | App switch triggered
+2026-02-18 14:34:57,880 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:58,273 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:34:58,881 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:34:59,882 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:00,305 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:00,677 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:00,883 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:01,719 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:01,884 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:02,885 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:03,886 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:04,205 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:04,575 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:04,887 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:05,239 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:05,889 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:06,156 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:06,692 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:06,890 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:07,705 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:07,891 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:08,708 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:08,892 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:09,893 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:10,686 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:10,895 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:11,896 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:12,896 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:13,897 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:14,898 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:15,899 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:16,900 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:17,901 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:18,902 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:19,903 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:20,904 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:21,905 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:22,906 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:23,908 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:24,909 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:25,910 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:26,911 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:27,912 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:28,913 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:29,915 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:30,916 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:31,917 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:32,918 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:33,919 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:34,920 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:35,466 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:35,922 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:36,481 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:36,798 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:36,923 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:37,628 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:35:37,925 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:38,090 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:38,928 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:39,792 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:39,929 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:40,822 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:40,930 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:41,848 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:41,931 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:42,313 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:35:42,932 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:43,933 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:44,315 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:44,934 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:45,393 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:45,791 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:45,935 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:46,823 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:46,937 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:47,937 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:48,939 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:49,295 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:49,940 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:50,941 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:51,085 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:51,942 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:52,118 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:52,944 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:53,203 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:53,945 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:54,183 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:35:54,947 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:55,948 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:56,735 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:35:56,948 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:56,952 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:57,949 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:57,952 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:58,950 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:35:58,985 | INFO     | system_controller | App switch triggered
+2026-02-18 14:35:59,952 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:00,401 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:00,953 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:01,451 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:01,954 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:02,521 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:36:02,955 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:03,957 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:04,958 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:05,959 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:06,416 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:06,960 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:07,033 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:36:07,483 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:07,832 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:36:07,962 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:07,980 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:08,480 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:36:08,905 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:08,963 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:09,964 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:10,965 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:11,967 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:12,967 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:13,714 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:13,968 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:14,130 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:36:14,968 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:15,970 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:16,971 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:17,972 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:18,973 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:19,974 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:20,975 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:21,508 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:21,976 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:22,977 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:23,977 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:24,978 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:25,978 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:26,980 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:27,981 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:28,947 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:28,982 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:29,950 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:29,983 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:30,985 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:31,468 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:31,986 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:32,543 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:32,987 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:33,988 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:34,022 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:34,989 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:35,990 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:36,136 | INFO     | system_controller | App switch triggered
+2026-02-18 14:36:36,992 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:37,616 | INFO     | system_controller | Screenshot saved: screenshot_20260218_143636.png
+2026-02-18 14:36:37,616 | INFO     | __main__ | Screenshot saved → screenshot_20260218_143636.png
+2026-02-18 14:36:37,993 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:38,796 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:38,994 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:39,996 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:40,455 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:40,997 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:41,460 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:41,998 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:42,562 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:42,999 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:43,826 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:44,000 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:44,826 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:45,001 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:46,002 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:46,234 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:47,003 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:47,331 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:48,004 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:48,370 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:49,005 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:49,432 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:50,006 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:50,445 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:51,007 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:51,782 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:52,008 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:53,009 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:53,079 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:54,010 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:55,012 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:56,013 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:57,013 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:57,173 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:58,015 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:58,166 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:36:59,016 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:36:59,468 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:36:59,592 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:00,016 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:00,624 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:01,017 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:02,019 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:03,020 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:04,021 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:05,022 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:06,023 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:07,024 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:08,025 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:08,450 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:37:09,027 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:09,528 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:37:10,027 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:11,029 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:12,030 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:13,031 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:14,032 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:15,033 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:16,035 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:16,920 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:37:17,036 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:18,037 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:18,741 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:37:19,038 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:20,039 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:21,000 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:37:21,040 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:22,041 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:22,116 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:22,994 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:37:23,043 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:23,215 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:24,044 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:25,045 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:26,046 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:27,047 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:27,827 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:28,048 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:29,049 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:30,050 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:30,891 | INFO     | system_controller | App switch triggered
+2026-02-18 14:37:31,051 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:32,053 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:33,054 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:33,636 | INFO     | __main__ | Exit key pressed
+2026-02-18 14:37:33,636 | INFO     | __main__ | Cleaning up…
+2026-02-18 14:37:33,876 | INFO     | __main__ | === AI Gesture Control stopped ===
+2026-02-18 14:37:34,054 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:35,055 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:36,057 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:37,058 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:38,059 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:39,061 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:40,062 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:41,063 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:42,065 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:43,066 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:44,068 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:45,069 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:46,070 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:47,072 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:48,073 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:49,075 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:50,076 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:51,078 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:37:52,078 | WARNING  | __main__ | Frame capture failed — retrying

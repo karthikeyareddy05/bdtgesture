@@ -1,0 +1,184 @@
+2026-02-18 14:16:47,311 | INFO     | __main__ | === AI Gesture Control starting ===
+2026-02-18 14:16:47,312 | INFO     | mouse_controller | Screen size detected: 1680 x 1050
+2026-02-18 14:16:47,312 | INFO     | system_controller | Using macOS system controller
+2026-02-18 14:17:04,010 | INFO     | __main__ | === AI Gesture Control starting ===
+2026-02-18 14:17:04,010 | INFO     | mouse_controller | Screen size detected: 1680 x 1050
+2026-02-18 14:17:04,011 | INFO     | system_controller | Using macOS system controller
+2026-02-18 14:17:06,252 | INFO     | __main__ | Camera opened: 640x480 @ 30 FPS target
+2026-02-18 14:17:16,662 | ERROR    | system_controller | osascript timed out
+2026-02-18 14:17:16,682 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:17,982 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:17:20,853 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:17:28,528 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:32,560 | INFO     | system_controller | App switch triggered
+2026-02-18 14:17:35,831 | INFO     | system_controller | App switch triggered
+2026-02-18 14:17:57,505 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:57,991 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:58,110 | INFO     | system_controller | App switch triggered
+2026-02-18 14:17:58,431 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:58,825 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:59,240 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:59,643 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:17:59,840 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:01,915 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:18:02,106 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:03,271 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:05,871 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:06,449 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:18:08,571 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:09,669 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:10,354 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:11,205 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:12,241 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:13,901 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:19,910 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:21,479 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:23,366 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:24,396 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:24,667 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:18:27,896 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:28,582 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:18:32,156 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:33,191 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:33,492 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:34,252 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:36,487 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:18:42,416 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:43,479 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:45,887 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:47,120 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:48,154 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:49,550 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:49,749 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:50,750 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:55,351 | INFO     | system_controller | App switch triggered
+2026-02-18 14:18:56,294 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:57,285 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:18:58,312 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:18:59,354 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:00,385 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:19:00,512 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:01,847 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:04,413 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:05,445 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:10,044 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:11,096 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:19:21,254 | ERROR    | system_controller | Screenshot failed: cannot identify image file '/var/folders/rq/_9gp9l_j3xj8krggwrt2y6fm0000gn/T/tmp0gfjd7t9.png'
+2026-02-18 14:19:31,495 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:33,264 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:36,065 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:37,210 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:19:38,092 | INFO     | system_controller | Screenshot saved: screenshot_20260218_141937.png
+2026-02-18 14:19:38,092 | INFO     | __main__ | Screenshot saved → screenshot_20260218_141937.png
+2026-02-18 14:19:39,096 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:40,748 | INFO     | system_controller | Screenshot saved: screenshot_20260218_141939.png
+2026-02-18 14:19:40,749 | INFO     | __main__ | Screenshot saved → screenshot_20260218_141939.png
+2026-02-18 14:19:41,628 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:42,671 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:19:45,065 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:49,159 | INFO     | system_controller | App switch triggered
+2026-02-18 14:19:50,118 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:19:58,956 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:00,020 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:10,793 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:12,499 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:20:16,215 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:17,747 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:19,261 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:19,754 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:20,246 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:20:21,276 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:20:22,560 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:20:23,576 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:20:29,609 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:30,611 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:31,638 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:32,639 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:33,672 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:34,705 | INFO     | system_controller | App switch triggered
+2026-02-18 14:20:49,022 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:49,239 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:49,490 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:49,706 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:53,305 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:53,723 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:53,925 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:54,159 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:54,371 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:54,594 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:54,820 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:56,150 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:56,843 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:57,076 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:20:57,584 | INFO     | system_controller | macOS mute → True
+2026-02-18 14:20:59,281 | INFO     | system_controller | macOS mute → False
+2026-02-18 14:21:01,334 | INFO     | system_controller | App switch triggered
+2026-02-18 14:21:02,579 | WARNING  | system_controller | brightness CLI not found — install via 'brew install brightness'. Falling back to key simulation.
+2026-02-18 14:21:03,666 | INFO     | system_controller | App switch triggered
+2026-02-18 14:21:04,698 | INFO     | system_controller | App switch triggered
+2026-02-18 14:21:40,827 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:41,830 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:42,833 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:43,835 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:44,837 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:45,841 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:46,844 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:47,846 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:48,847 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:49,850 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:50,851 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:51,852 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:52,853 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:53,855 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:54,858 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:55,861 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:56,863 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:57,865 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:58,867 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:21:59,869 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:00,872 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:01,874 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:02,877 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:03,878 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:04,881 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:05,884 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:06,885 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:07,888 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:08,890 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:09,893 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:22:10,895 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:11,468 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:12,471 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:13,651 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:14,653 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:15,655 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:16,656 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:17,658 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:18,659 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:19,661 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:20,663 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:21,664 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:22,666 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:23,667 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:24,668 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:25,671 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:26,672 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:27,673 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:28,676 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:29,677 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:30,677 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:31,678 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:32,680 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:33,682 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:34,683 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:35,684 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:36,685 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:37,687 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:38,688 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:39,689 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:40,689 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:41,691 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:42,691 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:43,693 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:44,694 | WARNING  | __main__ | Frame capture failed — retrying
+2026-02-18 14:27:45,695 | WARNING  | __main__ | Frame capture failed — retrying
